@@ -18,7 +18,7 @@ class Settings(BaseSettings):
     ocr_provider: str = "tesseract"
     llm_provider: str = "gemini"
     gemini_api_key: str = ""
-    gemini_model: str = "gemini-2.5-flash"
+    gemini_model: str = "gemini-3.8-flash"
 
     id_hash_secret: str = "dev-only-secret"
     kyc_retention_days: int = 7
